@@ -974,8 +974,10 @@
   </footer>
 
   <!-- BOTÓN FLOTANTE WHATSAPP -->
-  <a href="https://wa.me/528443805733?text=Hola%20DEYBS%20Barbecue,%20quiero%20hacer%20un%20pedido." target="_blank" class="float-wa">
-    WhatsApp 844-380-5733
+  <a href="https://www.google.com/maps/place/Deybs+BBQ/@25.4444854,-100.9783669,17z/data=!3m1!4b1!4m6!3m5!1s0x8688133a164683cb:0x9a29d316ba0a5455!8m2!3d25.4444854!4d-100.975792!16s%2Fg%2F11q2qvsc69?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="float-wa">
+    📍 Nos encontramos en José María LaFragua #776, Col. Cumbres, Saltillo, COAH.
+
+  </a>
   </a>
 
 </body>
